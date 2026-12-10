@@ -5,7 +5,7 @@ Automação em Python que, todo dia às 7h (horário de Brasília), lê as princ
 Ela substitui cerca de **30 minutos por dia** de leitura manual em vários sites, ou seja, cerca de 180 horas por ano.
 
 <!-- HORAS:INICIO -->
-⏱️ **20,0 h economizadas** em 40 dias de execução (última: 2026-12-08)
+⏱️ **20,5 h economizadas** em 41 dias de execução (última: 2026-12-09)
 <!-- HORAS:FIM -->
 
 ## Como funciona
